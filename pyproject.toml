@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "human-genome"
+version = "0.1.0"
+description = ""
+authors = ["iHideck <8610320+iHideck@users.noreply.github.com>"]
+readme = "README.md"
+packages = [{include = "human_genome"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
