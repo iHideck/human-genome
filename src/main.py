@@ -2,6 +2,7 @@ from Bio import SeqIO
 import gzip
 import os
 import requests
+from tqdm import tqdm
 
 
 file_path = "data/GRCh38_latest_genomic.fna.gz"
@@ -11,10 +12,21 @@ url = "https://ftp.ncbi.nlm.nih.gov/refseq/H_sapiens/annotation/GRCh38_latest/re
 def main():
     if not os.path.exists(file_path):
         print("Data does not exist. so trying to start downloading.")
-        response = requests.get(url)
+        response = requests.get(url, stream=True)
         if response.status_code == 200:
-            with open(file_path, 'wb') as f:
-                f.write(response.content)
+            total_size = int(response.headers.get('content-length', 0))
+            block_size = 1024
+            with open(file_path, 'wb') as file, tqdm(
+                desc=file_path,
+                total=total_size,
+                unit='B',
+                unit_scale=True,
+                unit_divisor=1024,
+            ) as bar:
+                for data in response.iter_content(block_size):
+                    bar.update(len(data))
+                    file.write(data)
+
             print("Succeeded in downloading:", file_path)
         else:
             print("Failed to download:", url)
