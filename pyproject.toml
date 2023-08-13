@@ -9,6 +9,7 @@ packages = [{include = "src"}]
 [tool.poetry.dependencies]
 python = "^3.11"
 biopython = "^1.81"
+requests = "^2.31.0"
 
 
 [build-system]
