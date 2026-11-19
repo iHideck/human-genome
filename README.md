@@ -22,6 +22,8 @@
 |---|---|
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
+| `make analyze-genome` | ゲノムを集計し、`results/` に CSV を書く（数分） |
+| `make draw-figures` | `results/` の CSV から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |
 | `make serve-site` | サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C） |
 | `make build-site` | サイトを `site/` に書き出す |
