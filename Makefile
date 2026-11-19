@@ -1,5 +1,6 @@
 .PHONY: install
 install:
+	poetry env use python3
 	poetry install
 
 .PHONY: download-genome
