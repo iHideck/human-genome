@@ -1,0 +1,19 @@
+.PHONY: install
+install:
+	poetry install
+
+.PHONY: download-genome
+download-genome:
+	poetry run python -m human_genome.genome
+
+.PHONY: test
+test:
+	poetry run pytest
+
+.PHONY: serve-site
+serve-site:
+	poetry run mkdocs serve
+
+.PHONY: build-site
+build-site:
+	poetry run mkdocs build --strict
