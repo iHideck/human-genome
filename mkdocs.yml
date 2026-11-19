@@ -1,0 +1,44 @@
+site_name: ヒトゲノムを読む
+site_description: ヒト参照ゲノムを自分で解析し、図で確かめるバイオインフォマティクスの学習ノート
+
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.sections
+    - navigation.footer
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードにする
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードにする
+
+nav:
+  - はじめに: index.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.snippets:
+      base_path: [figures, results]
+      check_paths: true
+
+extra_javascript:
+  # plotly（Python）が書き出す図と同じ版の plotly.js にする
+  - https://cdn.jsdelivr.net/npm/plotly.js-dist-min@4.1.1/plotly.min.js
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
