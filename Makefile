@@ -17,3 +17,11 @@ serve-site:
 .PHONY: build-site
 build-site:
 	poetry run mkdocs build --strict
+
+.PHONY: analyze-genome
+analyze-genome:
+	poetry run python -m human_genome.overview analyze
+
+.PHONY: draw-figures
+draw-figures:
+	poetry run python -m human_genome.overview draw
