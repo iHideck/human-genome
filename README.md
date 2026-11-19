@@ -11,6 +11,7 @@
 
 | 道具 | 何に使うか |
 |---|---|
+| asdf | `.tool-versions` の版の Python 3.11 を使う |
 | Python 3.11 | 解析とサイトのビルド |
 | Poetry | 依存の管理 |
 
