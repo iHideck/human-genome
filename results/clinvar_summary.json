@@ -1,0 +1,397 @@
+{
+  "variants": 4620758,
+  "by_type": [
+    {
+      "kind": "その他",
+      "significance": "その他",
+      "count": 114
+    },
+    {
+      "kind": "その他",
+      "significance": "判定が分かれる",
+      "count": 71
+    },
+    {
+      "kind": "その他",
+      "significance": "意味不明",
+      "count": 1035
+    },
+    {
+      "kind": "その他",
+      "significance": "病的",
+      "count": 126
+    },
+    {
+      "kind": "その他",
+      "significance": "良性",
+      "count": 916
+    },
+    {
+      "kind": "一塩基置換",
+      "significance": "その他",
+      "count": 243447
+    },
+    {
+      "kind": "一塩基置換",
+      "significance": "判定が分かれる",
+      "count": 176658
+    },
+    {
+      "kind": "一塩基置換",
+      "significance": "意味不明",
+      "count": 2325188
+    },
+    {
+      "kind": "一塩基置換",
+      "significance": "病的",
+      "count": 198640
+    },
+    {
+      "kind": "一塩基置換",
+      "significance": "良性",
+      "count": 1345934
+    },
+    {
+      "kind": "挿入",
+      "significance": "その他",
+      "count": 368
+    },
+    {
+      "kind": "挿入",
+      "significance": "判定が分かれる",
+      "count": 213
+    },
+    {
+      "kind": "挿入",
+      "significance": "意味不明",
+      "count": 2714
+    },
+    {
+      "kind": "挿入",
+      "significance": "病的",
+      "count": 7303
+    },
+    {
+      "kind": "挿入",
+      "significance": "良性",
+      "count": 5269
+    },
+    {
+      "kind": "欠失",
+      "significance": "その他",
+      "count": 9414
+    },
+    {
+      "kind": "欠失",
+      "significance": "判定が分かれる",
+      "count": 3340
+    },
+    {
+      "kind": "欠失",
+      "significance": "意味不明",
+      "count": 29117
+    },
+    {
+      "kind": "欠失",
+      "significance": "病的",
+      "count": 99822
+    },
+    {
+      "kind": "欠失",
+      "significance": "良性",
+      "count": 33443
+    },
+    {
+      "kind": "欠失と挿入",
+      "significance": "その他",
+      "count": 255
+    },
+    {
+      "kind": "欠失と挿入",
+      "significance": "判定が分かれる",
+      "count": 530
+    },
+    {
+      "kind": "欠失と挿入",
+      "significance": "意味不明",
+      "count": 9633
+    },
+    {
+      "kind": "欠失と挿入",
+      "significance": "病的",
+      "count": 8996
+    },
+    {
+      "kind": "欠失と挿入",
+      "significance": "良性",
+      "count": 1695
+    },
+    {
+      "kind": "短いくり返しの伸び縮み",
+      "significance": "その他",
+      "count": 753
+    },
+    {
+      "kind": "短いくり返しの伸び縮み",
+      "significance": "判定が分かれる",
+      "count": 1873
+    },
+    {
+      "kind": "短いくり返しの伸び縮み",
+      "significance": "意味不明",
+      "count": 11533
+    },
+    {
+      "kind": "短いくり返しの伸び縮み",
+      "significance": "病的",
+      "count": 12156
+    },
+    {
+      "kind": "短いくり返しの伸び縮み",
+      "significance": "良性",
+      "count": 15064
+    },
+    {
+      "kind": "重複",
+      "significance": "その他",
+      "count": 721
+    },
+    {
+      "kind": "重複",
+      "significance": "判定が分かれる",
+      "count": 1524
+    },
+    {
+      "kind": "重複",
+      "significance": "意味不明",
+      "count": 13329
+    },
+    {
+      "kind": "重複",
+      "significance": "病的",
+      "count": 40649
+    },
+    {
+      "kind": "重複",
+      "significance": "良性",
+      "count": 18915
+    }
+  ],
+  "consequences": {
+    "読み枠がずれる（フレームシフト）": 143079,
+    "途中で止まる（ナンセンス）": 87583,
+    "アミノ酸が変わる（ミスセンス）": 73723,
+    "スプライシングの目印が壊れる": 52751,
+    "イントロンの中": 39808,
+    "翻訳されない部分": 18651,
+    "アミノ酸がいくつか抜ける": 3305,
+    "アミノ酸は変わらない（同義）": 1239,
+    "アミノ酸がいくつか入る": 946
+  },
+  "spectrum": [
+    {
+      "substitution": "C>A",
+      "significance": "その他",
+      "count": 72335
+    },
+    {
+      "substitution": "C>A",
+      "significance": "判定が分かれる",
+      "count": 15342
+    },
+    {
+      "substitution": "C>A",
+      "significance": "意味不明",
+      "count": 277790
+    },
+    {
+      "substitution": "C>A",
+      "significance": "病的",
+      "count": 37478
+    },
+    {
+      "substitution": "C>A",
+      "significance": "良性",
+      "count": 117403
+    },
+    {
+      "substitution": "C>G",
+      "significance": "その他",
+      "count": 27288
+    },
+    {
+      "substitution": "C>G",
+      "significance": "判定が分かれる",
+      "count": 17775
+    },
+    {
+      "substitution": "C>G",
+      "significance": "意味不明",
+      "count": 339355
+    },
+    {
+      "substitution": "C>G",
+      "significance": "病的",
+      "count": 23440
+    },
+    {
+      "substitution": "C>G",
+      "significance": "良性",
+      "count": 126848
+    },
+    {
+      "substitution": "C>T",
+      "significance": "その他",
+      "count": 51148
+    },
+    {
+      "substitution": "C>T",
+      "significance": "判定が分かれる",
+      "count": 90723
+    },
+    {
+      "substitution": "C>T",
+      "significance": "意味不明",
+      "count": 902206
+    },
+    {
+      "substitution": "C>T",
+      "significance": "病的",
+      "count": 81253
+    },
+    {
+      "substitution": "C>T",
+      "significance": "良性",
+      "count": 645374
+    },
+    {
+      "substitution": "T>A",
+      "significance": "その他",
+      "count": 33363
+    },
+    {
+      "substitution": "T>A",
+      "significance": "判定が分かれる",
+      "count": 7380
+    },
+    {
+      "substitution": "T>A",
+      "significance": "意味不明",
+      "count": 140585
+    },
+    {
+      "substitution": "T>A",
+      "significance": "病的",
+      "count": 17246
+    },
+    {
+      "substitution": "T>A",
+      "significance": "良性",
+      "count": 56185
+    },
+    {
+      "substitution": "T>C",
+      "significance": "その他",
+      "count": 36501
+    },
+    {
+      "substitution": "T>C",
+      "significance": "判定が分かれる",
+      "count": 36346
+    },
+    {
+      "substitution": "T>C",
+      "significance": "意味不明",
+      "count": 493727
+    },
+    {
+      "substitution": "T>C",
+      "significance": "病的",
+      "count": 25726
+    },
+    {
+      "substitution": "T>C",
+      "significance": "良性",
+      "count": 326034
+    },
+    {
+      "substitution": "T>G",
+      "significance": "その他",
+      "count": 22727
+    },
+    {
+      "substitution": "T>G",
+      "significance": "判定が分かれる",
+      "count": 9083
+    },
+    {
+      "substitution": "T>G",
+      "significance": "意味不明",
+      "count": 171476
+    },
+    {
+      "substitution": "T>G",
+      "significance": "病的",
+      "count": 13471
+    },
+    {
+      "substitution": "T>G",
+      "significance": "良性",
+      "count": 73573
+    }
+  ],
+  "c_to_t_at_cpg": [
+    {
+      "cpg": false,
+      "significance": "その他",
+      "count": 33154
+    },
+    {
+      "cpg": false,
+      "significance": "判定が分かれる",
+      "count": 39470
+    },
+    {
+      "cpg": false,
+      "significance": "意味不明",
+      "count": 520950
+    },
+    {
+      "cpg": false,
+      "significance": "病的",
+      "count": 59969
+    },
+    {
+      "cpg": false,
+      "significance": "良性",
+      "count": 418391
+    },
+    {
+      "cpg": true,
+      "significance": "その他",
+      "count": 17994
+    },
+    {
+      "cpg": true,
+      "significance": "判定が分かれる",
+      "count": 51253
+    },
+    {
+      "cpg": true,
+      "significance": "意味不明",
+      "count": 381256
+    },
+    {
+      "cpg": true,
+      "significance": "病的",
+      "count": 21284
+    },
+    {
+      "cpg": true,
+      "significance": "良性",
+      "count": 226983
+    }
+  ],
+  "genome_cg_fraction": 0.048979749369754744,
+  "ref_mismatched": 0
+}

@@ -50,6 +50,7 @@ taaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaacccta
 | [6. 遺伝子の地図](genes.md) | 注釈から遺伝子を数え、GC 含量の地図と重ねる。遺伝子の形を比べる |
 | [7. 配列アラインメント](alignment.md) | 2 本の配列を並べて比べる。得点の表を動かす道具つき |
 | [8. リードのマッピング](mapping.md) | 自作の索引で、単元4のリードを染色体に並べる |
+| [9. 個人差と病気の変異](clinvar.md) | ClinVar の変異を数え、CpG の変わりやすさを確かめる |
 | [10. 完成版ゲノム T2T-CHM13](t2t.md) | N の穴が埋まったゲノムと、GRCh38 を比べる |
 
 ## 単元の読み方
