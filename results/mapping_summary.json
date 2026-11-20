@@ -1,0 +1,75 @@
+{
+  "reads": 200000,
+  "chromosome": "21",
+  "reference_length": 46709983,
+  "seeds": 40088058,
+  "outcome": {
+    "unmapped": 187398,
+    "repeat": 8262,
+    "unique": 2685,
+    "multi": 1655
+  },
+  "by_mismatches": {
+    "0": 927,
+    "1": 846,
+    "2": 912
+  },
+  "examples": [
+    {
+      "read": "TGGGTGTCATCAAAGCAGTGGACAAGAAGGCTGCTG",
+      "reference": "TGGGTGTCATCAAAGCATTGGACAAGAAGGCTGCTG",
+      "start": 23390911,
+      "strand": "+",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "TCTCACTTGTAAGTGGGAGCTAAATGCTGAGAACAC",
+      "reference": "TCTCACTTGTAAGTGGGAGCTAAATGATGAGAACAC",
+      "start": 26360609,
+      "strand": "-",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "GGACCACTTTGGTTTTCTTTTTTGCGTGTGGCAGTT",
+      "reference": "GGACCACTTTGGTTTTCTTTTTTGGGTGTGGCAGGT",
+      "start": 23391155,
+      "strand": "-",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "GGAGGGCTTGCCGATGTGCTGGTGGGTGCCACCTCC",
+      "reference": "GGAGGGCTTGCCGATGTGCTGGTGGCTGCCACCTCC",
+      "start": 30263482,
+      "strand": "+",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIII+IIIIAIIEII"
+    },
+    {
+      "read": "TACCATGAAGGCACAATCAGAGTGCTCCAGGGTGGT",
+      "reference": "TACTATGAAGGCACAATCTGAGTGCTCCAGGGTGGT",
+      "start": 23408501,
+      "strand": "-",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "GTGAGGCGCTCCACAATGGGACACTGAGCTTTGCGG",
+      "reference": "GTGAGGGGCTCCACAATGGGGCACTGAGCTTTGCGG",
+      "start": 33481977,
+      "strand": "+",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "CACATCCTTGCTAATTTCAAAAACTACCAGTTCTTT",
+      "reference": "CACATCCTTGCTAATTTCAAAAACTACCAGTTCATT",
+      "start": 31840709,
+      "strand": "-",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
+    },
+    {
+      "read": "TGCAATTCAATATGAAAATCACCTCGGAGCTGGTAA",
+      "reference": "TGCAATTCAATATGAAAATCACCTCAGAGCTGGTAA",
+      "start": 10014914,
+      "strand": "+",
+      "quality": "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIBIII"
+    }
+  ]
+}

@@ -40,6 +40,7 @@ analyze-genome:
 	poetry run python -m human_genome.debruijn analyze
 	poetry run python -m human_genome.genes analyze
 	poetry run python -m human_genome.alignment analyze
+	poetry run python -m human_genome.mapping analyze
 
 .PHONY: draw-figures
 draw-figures:
@@ -51,3 +52,4 @@ draw-figures:
 	poetry run python -m human_genome.debruijn draw
 	poetry run python -m human_genome.genes draw
 	poetry run python -m human_genome.alignment draw
+	poetry run python -m human_genome.mapping draw

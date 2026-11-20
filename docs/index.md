@@ -49,6 +49,7 @@ taaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaacccta
 | [5. de Bruijn グラフ](debruijn.md) | 短いリードから配列を組み立てる。グラフを動かす道具つき |
 | [6. 遺伝子の地図](genes.md) | 注釈から遺伝子を数え、GC 含量の地図と重ねる。遺伝子の形を比べる |
 | [7. 配列アラインメント](alignment.md) | 2 本の配列を並べて比べる。得点の表を動かす道具つき |
+| [8. リードのマッピング](mapping.md) | 自作の索引で、単元4のリードを染色体に並べる |
 
 ## 単元の読み方
 
