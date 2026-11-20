@@ -23,6 +23,10 @@ build-site:
 download-annotation:
 	poetry run python -m human_genome.genes download
 
+.PHONY: download-t2t
+download-t2t:
+	poetry run python -m human_genome.t2t download
+
 .PHONY: download-reads
 download-reads:
 	poetry run python -m human_genome.fastq download
@@ -41,6 +45,7 @@ analyze-genome:
 	poetry run python -m human_genome.genes analyze
 	poetry run python -m human_genome.alignment analyze
 	poetry run python -m human_genome.mapping analyze
+	poetry run python -m human_genome.t2t analyze
 
 .PHONY: draw-figures
 draw-figures:
@@ -53,3 +58,4 @@ draw-figures:
 	poetry run python -m human_genome.genes draw
 	poetry run python -m human_genome.alignment draw
 	poetry run python -m human_genome.mapping draw
+	poetry run python -m human_genome.t2t draw
