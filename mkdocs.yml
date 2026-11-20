@@ -24,6 +24,7 @@ nav:
   - はじめに: index.md
   - 1. ヒトゲノムの全体像: overview.md
   - 2. 染色体の模様: windows.md
+  - 3. k-mer と CpG: kmers.md
   - 4. FASTQ と品質: fastq.md
 
 markdown_extensions:
@@ -47,5 +48,6 @@ extra_javascript:
   # plotly（Python）が書き出す図と同じ版の plotly.js にする
   - https://cdn.jsdelivr.net/npm/plotly.js-dist-min@4.1.1/plotly.min.js
   - javascripts/figures.js
+  - javascripts/kmer-playground.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
