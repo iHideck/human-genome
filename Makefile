@@ -23,8 +23,10 @@ build-site:
 analyze-genome:
 	poetry run python -m human_genome.overview analyze
 	poetry run python -m human_genome.samples analyze
+	poetry run python -m human_genome.windows analyze
 
 .PHONY: draw-figures
 draw-figures:
 	poetry run python -m human_genome.overview draw
 	poetry run python -m human_genome.samples draw
+	poetry run python -m human_genome.windows draw

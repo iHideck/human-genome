@@ -23,6 +23,7 @@ theme:
 nav:
   - はじめに: index.md
   - 1. ヒトゲノムの全体像: overview.md
+  - 2. 染色体の模様: windows.md
 
 markdown_extensions:
   - admonition
