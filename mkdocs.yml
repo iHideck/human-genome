@@ -28,6 +28,7 @@ nav:
   - 4. FASTQ と品質: fastq.md
   - 5. de Bruijn グラフ: debruijn.md
   - 6. 遺伝子の地図: genes.md
+  - 7. 配列アラインメント: alignment.md
 
 markdown_extensions:
   - admonition
@@ -46,6 +47,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/bases.css
   - stylesheets/graph.css
+  - stylesheets/alignment.css
 
 extra_javascript:
   # plotly（Python）が書き出す図と同じ版の plotly.js にする
@@ -53,5 +55,6 @@ extra_javascript:
   - javascripts/figures.js
   - javascripts/kmer-playground.js
   - javascripts/debruijn-playground.js
+  - javascripts/alignment-playground.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js

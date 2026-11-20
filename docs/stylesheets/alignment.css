@@ -1,0 +1,120 @@
+/* 配列アラインメント: 並べた 2 本の配列と、得点の表 */
+.alignment {
+  margin: 0.6em 0 1.2em;
+  overflow-x: auto;
+}
+
+.alignment-block {
+  margin-bottom: 0.8em;
+}
+
+.alignment-row {
+  display: flex;
+  gap: 2px;
+  font-family: var(--md-code-font-family);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+
+.alignment-row .base,
+.alignment-row.marks span {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.35em;
+  height: 1.6em;
+  border-radius: 3px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.alignment-row.marks span {
+  color: var(--md-default-fg-color--light);
+  height: 1.1em;
+}
+
+.alignment-row .base-gap {
+  background: transparent;
+  color: var(--md-default-fg-color--light);
+  box-shadow: inset 0 0 0 1px var(--md-default-fg-color--lighter);
+}
+
+.alignment-row .base.diff {
+  opacity: 0.5;
+}
+
+.alignment-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.2em;
+}
+
+.alignment-inputs input,
+.alignment-inputs select {
+  display: block;
+  margin-top: 0.3em;
+  padding: 0.3em 0.5em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--md-default-fg-color);
+  font-family: var(--md-code-font-family);
+}
+
+.alignment-inputs input[type="text"] {
+  width: 12em;
+  text-transform: uppercase;
+}
+
+.alignment-inputs input[type="number"] {
+  width: 4.5em;
+}
+
+.dp-scroll {
+  overflow-x: auto;
+}
+
+.md-typeset .dp-table {
+  display: table;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-family: var(--md-code-font-family);
+  font-size: 0.7rem;
+}
+
+.md-typeset .dp-table th,
+.md-typeset .dp-table td {
+  min-width: 2.2em;
+  padding: 0.3em;
+  border: 0;
+  text-align: center;
+}
+
+.md-typeset .dp-table td {
+  border-radius: 3px;
+  /* 得点が高いマスほど濃い青 */
+  background: rgb(54 129 226 / calc(0.08 + var(--t) * 0.5));
+}
+
+.md-typeset .dp-table td.on-path {
+  outline: 2px solid var(--md-default-fg-color);
+  outline-offset: -2px;
+  font-weight: 700;
+}
+
+.md-typeset .dp-table td:hover {
+  outline: 2px dashed var(--md-accent-fg-color);
+  outline-offset: -2px;
+}
+
+.dp-table .base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 3px;
+  color: #fff;
+  font-weight: 700;
+}
