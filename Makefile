@@ -19,6 +19,10 @@ serve-site:
 build-site:
 	poetry run mkdocs build --strict
 
+.PHONY: download-annotation
+download-annotation:
+	poetry run python -m human_genome.genes download
+
 .PHONY: download-reads
 download-reads:
 	poetry run python -m human_genome.fastq download
@@ -34,6 +38,7 @@ analyze-genome:
 	poetry run python -m human_genome.windows analyze
 	poetry run python -m human_genome.kmers analyze
 	poetry run python -m human_genome.debruijn analyze
+	poetry run python -m human_genome.genes analyze
 
 .PHONY: draw-figures
 draw-figures:
@@ -43,3 +48,4 @@ draw-figures:
 	poetry run python -m human_genome.fastq draw
 	poetry run python -m human_genome.kmers draw
 	poetry run python -m human_genome.debruijn draw
+	poetry run python -m human_genome.genes draw
