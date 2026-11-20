@@ -22,6 +22,7 @@
 |---|---|
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
+| `make download-annotation` | 単元6の遺伝子の注釈（GFF、78MB）を `data/` に取る |
 | `make download-reads` | 単元4の FASTQ（DRR000031）の先頭 20MB を `data/` に取る |
 | `make analyze-reads` | FASTQ の品質を集計し、`results/` に書く |
 | `make analyze-genome` | ゲノムを集計し、`results/` に CSV と JSON を書く（1 時間ほど） |
