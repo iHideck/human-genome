@@ -24,6 +24,7 @@ nav:
   - はじめに: index.md
   - 1. ヒトゲノムの全体像: overview.md
   - 2. 染色体の模様: windows.md
+  - 4. FASTQ と品質: fastq.md
 
 markdown_extensions:
   - admonition
