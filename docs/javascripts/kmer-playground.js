@@ -55,7 +55,9 @@ function buildKmerPlayground(root) {
     const count = (s) => [...seq.matchAll(new RegExp(`(?=${s})`, "g"))].length;
     const known = count("[ACGT]");
     const cg = count("CG");
-    const expected = known ? (count("C") * count("G")) / known : 0;
+    // kmers.py の observed_expected と同じ式: (CG の数 / 2 塩基の並びの数) / (C の割合 × G の割合)
+    const pairs = count("[ACGT][ACGT]");
+    const expected = known && pairs ? pairs * (count("C") / known) * (count("G") / known) : 0;
     const shown = Math.min(rows.length, 16);
     summary.textContent =
       `${4 ** k} 種類のうち ${counts.size} 種類が現れました（表は多い順に ${shown} 個）。` +
