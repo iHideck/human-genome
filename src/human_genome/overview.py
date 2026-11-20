@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 
-from human_genome.charts import BLUE, GRAY, write_fragment
+from human_genome.charts import BASE_COLORS, BLUE, GRAY, write_fragment
 from human_genome.composition import chromosome_name, count_bases
 from human_genome.genome import read_records
 
@@ -110,6 +110,58 @@ def draw() -> None:
         ),
     )
     write_fragment(masked, "overview-soft-masked")
+
+    bases = go.Figure(
+        [
+            go.Bar(
+                name=base,
+                x=nuclear["chromosome"],
+                y=nuclear[base.lower()] / nuclear["acgt"] * 100,
+                marker_color=BASE_COLORS[base],
+                hovertemplate=f"chr%{{x}}<br>{base}: %{{y:.1f}}%<extra></extra>",
+            )
+            for base in "ACGT"
+        ],
+        layout=dict(
+            title="染色体ごとの塩基の割合",
+            barmode="stack",
+            yaxis=dict(title="決まった塩基に対する割合（%）", range=[0, 100]),
+            legend=dict(orientation="h", y=-0.2, traceorder="normal"),
+        ),
+    )
+    write_fragment(bases, "overview-bases")
+
+    pairs = go.Figure(
+        [
+            go.Scatter(
+                x=[0, 35],
+                y=[0, 35],
+                mode="lines",
+                line=dict(color=GRAY, dash="dot", width=2),
+                hoverinfo="skip",
+                showlegend=False,
+            ),
+            *[
+                go.Scatter(
+                    name=f"{left} と {right}",
+                    x=nuclear[left.lower()] / nuclear["acgt"] * 100,
+                    y=nuclear[right.lower()] / nuclear["acgt"] * 100,
+                    customdata=nuclear["chromosome"],
+                    mode="markers",
+                    marker=dict(color=BASE_COLORS[left], size=10, line=dict(color=BASE_COLORS[right], width=3)),
+                    hovertemplate=f"chr%{{customdata}}<br>{left}: %{{x:.2f}}%<br>{right}: %{{y:.2f}}%<extra></extra>",
+                )
+                for left, right in [("A", "T"), ("G", "C")]
+            ],
+        ],
+        layout=dict(
+            title="1本の鎖の上でも A ≒ T、G ≒ C（シャルガフの第2法則）",
+            xaxis=dict(title="A・G の割合（%）", range=[15, 35], type="linear"),
+            yaxis=dict(title="T・C の割合（%）", range=[15, 35]),
+            legend=dict(orientation="h", y=-0.2),
+        ),
+    )
+    write_fragment(pairs, "overview-pairs", x_title=None)
 
     summary = table[["label", "accession", "length", "acgt", "n_percent", "gc_percent", "soft_masked_percent"]]
     summary = summary.rename(

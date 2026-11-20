@@ -38,6 +38,9 @@ markdown_extensions:
       base_path: [figures, results]
       check_paths: true
 
+extra_css:
+  - stylesheets/bases.css
+
 extra_javascript:
   # plotly（Python）が書き出す図と同じ版の plotly.js にする
   - https://cdn.jsdelivr.net/npm/plotly.js-dist-min@4.1.1/plotly.min.js
