@@ -1,0 +1,26 @@
+[
+  {
+    "id": "telomere",
+    "title": "N のあとに始まるテロメア",
+    "chromosome": "1",
+    "start": 9971,
+    "end": 10090,
+    "sequence": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccc"
+  },
+  {
+    "id": "cpg-island",
+    "title": "CG が多い区間（CpG アイランド）",
+    "chromosome": "1",
+    "start": 2228201,
+    "end": 2228320,
+    "sequence": "CGACGCGGCCGGCCAGCGCCGCCGGGACGAGCCGGGCGGGCGCCTCGCGGTGGGAGGagcggggcggcggcggcgcgccGCGCGAGGACGGCCCGGCGGGCCCCGCGCCCGCGCCCCCGC"
+  },
+  {
+    "id": "repeat",
+    "title": "ふつうの配列からくり返し配列（小文字）へ",
+    "chromosome": "1",
+    "start": 1002119,
+    "end": 1002238,
+    "sequence": "CTGGGCCTCCCCCAGTCCCTAGACAGGCAGGGAGTTCGGGATGGAAGGAGGAGCCTGAGGatcgtttttatttattttttttttgtagagatggggatctccctatgttgcccaggctgg"
+  }
+]

@@ -1,0 +1,62 @@
+/* 塩基の色。src/human_genome/charts.py の BASE_COLORS と、figures.js の DARK_COLORS と同じ値にする */
+[data-md-color-scheme="default"] {
+  --base-a: #248a0f;
+  --base-c: #3681e2;
+  --base-g: #e6a100;
+  --base-t: #f25a73;
+  --base-n: #a3a29b;
+}
+
+[data-md-color-scheme="slate"] {
+  --base-a: #1b7e2a;
+  --base-c: #3a81d7;
+  --base-g: #bd891c;
+  --base-t: #d13760;
+  --base-n: #6b6a66;
+}
+
+/* 配列: 1 文字ずつ色の地に白い文字で並べる */
+.dna {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin: 0.6em 0 1.2em;
+  font-family: var(--md-code-font-family);
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.dna .base,
+.base-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.35em;
+  height: 1.6em;
+  border-radius: 3px;
+  color: #fff;
+  font-family: var(--md-code-font-family);
+  font-weight: 700;
+}
+
+.base-chip {
+  width: 1.6em;
+  margin-right: 0.25em;
+}
+
+.base-a { background: var(--base-a); }
+.base-c { background: var(--base-c); }
+.base-g { background: var(--base-g); }
+.base-t { background: var(--base-t); }
+.base-n { background: var(--base-n); }
+
+/* 小文字（ソフトマスク）は、色を薄くして小文字のまま見せる */
+.dna .base.soft {
+  opacity: 0.55;
+  font-weight: 400;
+}
+
+.dna-caption {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+}
