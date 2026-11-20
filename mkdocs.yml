@@ -30,6 +30,7 @@ nav:
   - 6. 遺伝子の地図: genes.md
   - 7. 配列アラインメント: alignment.md
   - 8. リードのマッピング: mapping.md
+  - 9. 個人差と病気の変異: clinvar.md
   - 10. 完成版ゲノム T2T-CHM13: t2t.md
 
 markdown_extensions:

@@ -16,7 +16,9 @@ _INK = "#8a8984"
 _GRID = "rgba(138, 137, 132, 0.25)"
 
 
-def write_fragment(figure: go.Figure, name: str, height: int = 420, x_title: str | None = "染色体") -> Path:
+def write_fragment(
+    figure: go.Figure, name: str, height: int = 420, x_title: str | None = "染色体", left: int = 50
+) -> Path:
     """図のデータを JSON として埋め込んだ断片を書く。描くのは docs/javascripts/figures.js。
 
     plotly.js はページの最後で読み込まれるので、断片の中で直接 Plotly を呼ぶと、まだ無くて描けない。
@@ -26,7 +28,7 @@ def write_fragment(figure: go.Figure, name: str, height: int = 420, x_title: str
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font=dict(color=_INK),
-        margin=dict(l=50, r=20, t=50, b=40),
+        margin=dict(l=left, r=20, t=50, b=40),
         bargap=0.25,
     )
     if x_title:
