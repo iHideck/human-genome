@@ -23,6 +23,7 @@
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
 | `make download-annotation` | 単元6の遺伝子の注釈（GFF、78MB）を `data/` に取る |
+| `make download-clinvar` | 単元9の ClinVar の変異（VCF、200MB）を `data/` に取る |
 | `make download-t2t` | 単元10の T2T-CHM13（930MB）を `data/` に取る |
 | `make download-reads` | 単元4の FASTQ（DRR000031）の先頭 20MB を `data/` に取る |
 | `make analyze-reads` | FASTQ の品質を集計し、`results/` に書く |
