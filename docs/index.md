@@ -38,6 +38,16 @@ taaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaacccta
 
 --8<-- "sample-telomere.html"
 
+## 単元
+
+| 単元 | 何をするか |
+|---|---|
+| [1. ヒトゲノムの全体像](overview.md) | 染色体ごとの長さ・GC 含量・N を数え、実際の配列をのぞく |
+| [2. 染色体の模様](windows.md) | 100kb ごとの GC 含量で、染色体のしま模様を描く |
+| [3. k-mer と CpG](kmers.md) | 塩基の並びを数え、CG だけが少ない理由を探る。自分で数える道具つき |
+| [4. FASTQ と品質](fastq.md) | シーケンサーの読み取りの確かさを、自作の FastQC で見る |
+| [5. de Bruijn グラフ](debruijn.md) | 短いリードから配列を組み立てる。グラフを動かす道具つき |
+
 ## 単元の読み方
 
 各単元は、次の順に書いています。

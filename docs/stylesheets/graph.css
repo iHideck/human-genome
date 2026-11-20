@@ -1,0 +1,62 @@
+/* de Bruijn グラフの道具 */
+.graph {
+  display: block;
+  width: 100%;
+  height: 380px;
+  margin: 0.5em 0;
+}
+
+.graph-edge {
+  fill: none;
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.5;
+}
+
+.graph-edge.repeated {
+  stroke-width: 3.5;
+}
+
+.graph-arrow {
+  fill: var(--md-default-fg-color--light);
+}
+
+.graph-node {
+  fill: var(--md-default-bg-color);
+  stroke: var(--md-default-fg-color--lighter);
+  stroke-width: 1.5;
+}
+
+.graph-node.branching {
+  stroke: var(--md-default-fg-color);
+  stroke-width: 3;
+}
+
+.graph-label {
+  font-family: var(--md-code-font-family);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fill-a { fill: var(--base-a); }
+.fill-c { fill: var(--base-c); }
+.fill-g { fill: var(--base-g); }
+.fill-t { fill: var(--base-t); }
+.fill-n { fill: var(--base-n); }
+
+.playground-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-bottom: 0.8em;
+}
+
+.playground-presets .md-button {
+  padding: 0.3em 1em;
+  font-size: 0.7rem;
+}
+
+.playground-contigs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
