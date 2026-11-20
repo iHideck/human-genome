@@ -22,8 +22,8 @@
 |---|---|
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
-| `make analyze-genome` | ゲノムを集計し、`results/` に CSV を書く（数分） |
-| `make draw-figures` | `results/` の CSV から、`figures/` に図を書く |
+| `make analyze-genome` | ゲノムを集計し、`results/` に CSV と JSON を書く（数十分） |
+| `make draw-figures` | `results/` の結果から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |
 | `make serve-site` | サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C） |
 | `make build-site` | サイトを `site/` に書き出す |
@@ -33,6 +33,6 @@
 | 場所 | 中身 |
 |---|---|
 | `src/human_genome/` | ダウンロード・集計・図の書き出し |
-| `docs/` | サイトのページ |
-| `results/` | 集計の結果（CSV）。サイトはこれだけを読み、ゲノムは読まない |
+| `docs/` | サイトのページ。塩基の色は `docs/stylesheets/bases.css` |
+| `results/` | 集計の結果（CSV・JSON）。サイトはこれだけを読み、ゲノムは読まない |
 | `figures/` | ページに埋め込む図（Plotly の HTML の断片） |

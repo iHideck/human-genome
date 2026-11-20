@@ -22,6 +22,22 @@ taaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaacccta
 - `N` は、まだ決まっていない塩基です
 - 小文字は、くり返し配列として印を付けた塩基です（ソフトマスク）。ここの `TAACCC` のくり返しは、染色体の端を守るテロメアです
 
+## 塩基の色
+
+このサイトでは、塩基をいつも同じ色で示します。
+
+| 色 | 塩基 | 相手 |
+|---|---|---|
+| <span class="base-chip base-a">A</span> | アデニン | T と 2 本の水素結合で組む |
+| <span class="base-chip base-c">C</span> | シトシン | G と 3 本の水素結合で組む |
+| <span class="base-chip base-g">G</span> | グアニン | C と組む |
+| <span class="base-chip base-t">T</span> | チミン | A と組む |
+| <span class="base-chip base-n">N</span> | 未決定 | — |
+
+1番染色体の先頭を、この色で並べるとこうなります。灰色の `N` が続いたあと、薄い色の小文字で `TAACCC` がくり返します。
+
+--8<-- "sample-telomere.html"
+
 ## 単元の読み方
 
 各単元は、次の順に書いています。
