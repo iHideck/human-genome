@@ -1,0 +1,240 @@
+{
+  "region": "CTGGGCCTCCCCCAGTCCCTAGACAGGCAGGGAGTTCGGGATGGAAGGAGGAGCCTGAGGATCGTTTTTATTTATTTTTTTTTTGTAGAGATGGGGATCTCCCTATGTTGCCCAGGCTGGTCTCGAACTCCTGGCCCGAGACGATGCTCCTGCCTCGGCCTCCCAACGTGCTGGGACTACAGGCGTGAGTCTCCTCCCTGCCAAGCGTGGCTGGGACTGATCATTCCCTCACTGGTTTTTAGATGGGCTCACTTCCCCTCCTTGTACCTGTTTTCTCATCTGTAAAAGGGAGCTAACTTT",
+  "start": 1002119,
+  "reads": 114,
+  "read_length": 40,
+  "by_k": [
+    {
+      "k": 3,
+      "nodes": 16,
+      "edges": 61,
+      "contigs": 61,
+      "longest": 3,
+      "restored": false
+    },
+    {
+      "k": 4,
+      "nodes": 61,
+      "edges": 152,
+      "contigs": 148,
+      "longest": 5,
+      "restored": false
+    },
+    {
+      "k": 5,
+      "nodes": 152,
+      "edges": 230,
+      "contigs": 148,
+      "longest": 9,
+      "restored": false
+    },
+    {
+      "k": 6,
+      "nodes": 230,
+      "edges": 269,
+      "contigs": 83,
+      "longest": 23,
+      "restored": false
+    },
+    {
+      "k": 7,
+      "nodes": 269,
+      "edges": 283,
+      "contigs": 35,
+      "longest": 45,
+      "restored": false
+    },
+    {
+      "k": 8,
+      "nodes": 283,
+      "edges": 288,
+      "contigs": 15,
+      "longest": 75,
+      "restored": false
+    },
+    {
+      "k": 9,
+      "nodes": 288,
+      "edges": 290,
+      "contigs": 8,
+      "longest": 90,
+      "restored": false
+    },
+    {
+      "k": 10,
+      "nodes": 290,
+      "edges": 291,
+      "contigs": 5,
+      "longest": 103,
+      "restored": false
+    },
+    {
+      "k": 11,
+      "nodes": 291,
+      "edges": 290,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 12,
+      "nodes": 290,
+      "edges": 289,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 13,
+      "nodes": 289,
+      "edges": 288,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 14,
+      "nodes": 288,
+      "edges": 287,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 15,
+      "nodes": 287,
+      "edges": 286,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 16,
+      "nodes": 286,
+      "edges": 285,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 17,
+      "nodes": 285,
+      "edges": 284,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 18,
+      "nodes": 284,
+      "edges": 283,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 19,
+      "nodes": 283,
+      "edges": 282,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 20,
+      "nodes": 282,
+      "edges": 281,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 21,
+      "nodes": 281,
+      "edges": 280,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 22,
+      "nodes": 280,
+      "edges": 279,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 23,
+      "nodes": 279,
+      "edges": 278,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 24,
+      "nodes": 278,
+      "edges": 277,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 25,
+      "nodes": 277,
+      "edges": 276,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 26,
+      "nodes": 276,
+      "edges": 275,
+      "contigs": 1,
+      "longest": 300,
+      "restored": true
+    },
+    {
+      "k": 27,
+      "nodes": 275,
+      "edges": 273,
+      "contigs": 2,
+      "longest": 217,
+      "restored": false
+    },
+    {
+      "k": 28,
+      "nodes": 273,
+      "edges": 271,
+      "contigs": 2,
+      "longest": 217,
+      "restored": false
+    },
+    {
+      "k": 29,
+      "nodes": 271,
+      "edges": 269,
+      "contigs": 2,
+      "longest": 217,
+      "restored": false
+    },
+    {
+      "k": 30,
+      "nodes": 269,
+      "edges": 267,
+      "contigs": 2,
+      "longest": 217,
+      "restored": false
+    },
+    {
+      "k": 31,
+      "nodes": 267,
+      "edges": 265,
+      "contigs": 2,
+      "longest": 217,
+      "restored": false
+    }
+  ]
+}
