@@ -29,6 +29,7 @@ nav:
   - 5. de Bruijn グラフ: debruijn.md
   - 6. 遺伝子の地図: genes.md
   - 7. 配列アラインメント: alignment.md
+  - 8. リードのマッピング: mapping.md
 
 markdown_extensions:
   - admonition
