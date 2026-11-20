@@ -51,6 +51,7 @@ analyze-genome:
 	poetry run python -m human_genome.mapping analyze
 	poetry run python -m human_genome.clinvar analyze
 	poetry run python -m human_genome.t2t analyze
+	poetry run python -m human_genome.genome_mapping analyze
 
 .PHONY: draw-figures
 draw-figures:
@@ -65,3 +66,4 @@ draw-figures:
 	poetry run python -m human_genome.mapping draw
 	poetry run python -m human_genome.clinvar draw
 	poetry run python -m human_genome.t2t draw
+	poetry run python -m human_genome.genome_mapping draw
