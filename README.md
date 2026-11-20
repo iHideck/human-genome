@@ -22,6 +22,8 @@
 |---|---|
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
+| `make download-reads` | 単元4の FASTQ（DRR000031）の先頭 20MB を `data/` に取る |
+| `make analyze-reads` | FASTQ の品質を集計し、`results/` に書く |
 | `make analyze-genome` | ゲノムを集計し、`results/` に CSV と JSON を書く（1 時間ほど） |
 | `make draw-figures` | `results/` の結果から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |

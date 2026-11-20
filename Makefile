@@ -19,6 +19,14 @@ serve-site:
 build-site:
 	poetry run mkdocs build --strict
 
+.PHONY: download-reads
+download-reads:
+	poetry run python -m human_genome.fastq download
+
+.PHONY: analyze-reads
+analyze-reads:
+	poetry run python -m human_genome.fastq analyze
+
 .PHONY: analyze-genome
 analyze-genome:
 	poetry run python -m human_genome.overview analyze
@@ -30,3 +38,4 @@ draw-figures:
 	poetry run python -m human_genome.overview draw
 	poetry run python -m human_genome.samples draw
 	poetry run python -m human_genome.windows draw
+	poetry run python -m human_genome.fastq draw
