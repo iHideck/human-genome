@@ -25,7 +25,7 @@
 | `make download-annotation` | 単元6の遺伝子の注釈（GFF、78MB）を `data/` に取る |
 | `make download-reads` | 単元4の FASTQ（DRR000031）の先頭 20MB を `data/` に取る |
 | `make analyze-reads` | FASTQ の品質を集計し、`results/` に書く |
-| `make analyze-genome` | ゲノムを集計し、`results/` に CSV と JSON を書く（1 時間ほど） |
+| `make analyze-genome` | ゲノム・注釈・リードを使う集計をすべて流し、`results/` に書く（1 時間ほど。先に 3 つの download が要る） |
 | `make draw-figures` | `results/` の結果から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |
 | `make serve-site` | サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C） |
