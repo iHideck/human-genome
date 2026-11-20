@@ -33,6 +33,7 @@ analyze-genome:
 	poetry run python -m human_genome.samples analyze
 	poetry run python -m human_genome.windows analyze
 	poetry run python -m human_genome.kmers analyze
+	poetry run python -m human_genome.debruijn analyze
 
 .PHONY: draw-figures
 draw-figures:
@@ -41,3 +42,4 @@ draw-figures:
 	poetry run python -m human_genome.windows draw
 	poetry run python -m human_genome.fastq draw
 	poetry run python -m human_genome.kmers draw
+	poetry run python -m human_genome.debruijn draw
