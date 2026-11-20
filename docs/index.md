@@ -47,6 +47,7 @@ taaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaaccctaacccta
 | [3. k-mer と CpG](kmers.md) | 塩基の並びを数え、CG だけが少ない理由を探る。自分で数える道具つき |
 | [4. FASTQ と品質](fastq.md) | シーケンサーの読み取りの確かさを、自作の FastQC で見る |
 | [5. de Bruijn グラフ](debruijn.md) | 短いリードから配列を組み立てる。グラフを動かす道具つき |
+| [6. 遺伝子の地図](genes.md) | 注釈から遺伝子を数え、GC 含量の地図と重ねる。遺伝子の形を比べる |
 
 ## 単元の読み方
 

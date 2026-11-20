@@ -27,6 +27,7 @@ nav:
   - 3. k-mer と CpG: kmers.md
   - 4. FASTQ と品質: fastq.md
   - 5. de Bruijn グラフ: debruijn.md
+  - 6. 遺伝子の地図: genes.md
 
 markdown_extensions:
   - admonition
