@@ -1,4 +1,6 @@
 site_name: ヒトゲノムを読む
+site_url: https://ihideck.github.io/human-genome/
+repo_url: https://github.com/iHideck/human-genome
 site_description: ヒト参照ゲノムを自分で解析し、図で確かめるバイオインフォマティクスの学習ノート
 
 theme:
