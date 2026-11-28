@@ -2,10 +2,13 @@
 
 ヒトの参照ゲノム（GRCh38）を自分で解析し、結果を図で解説するバイオインフォマティクスの学習サイトです。
 
+サイト: https://ihideck.github.io/human-genome/
+
 ## できること
 
 - NCBI からヒト参照ゲノム（圧縮して約 1GB）をダウンロードする
 - ゲノムを集計し、図と解説のページを MkDocs のサイトにする
+- main に入ったページ・図・集計の結果を、GitHub Pages に出す（`.github/workflows/pages.yml`）
 
 ## 準備
 
