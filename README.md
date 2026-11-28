@@ -23,6 +23,7 @@
 
 | コマンド | 何をするか |
 |---|---|
+| `make help` | コマンドの一覧を表示する（`make` だけでも同じ） |
 | `make install` | 依存を入れる |
 | `make download-genome` | ゲノムを `data/` にダウンロードする |
 | `make download-annotation` | 単元6の遺伝子の注釈（GFF、78MB）を `data/` に取る |
@@ -30,7 +31,7 @@
 | `make download-t2t` | 単元10の T2T-CHM13（930MB）を `data/` に取る |
 | `make download-reads` | 単元4の FASTQ（DRR000031）の先頭 20MB を `data/` に取る |
 | `make analyze-reads` | FASTQ の品質を集計し、`results/` に書く |
-| `make analyze-genome` | ゲノム・注釈・リードを使う集計をすべて流し、`results/` に書く（1 時間ほど。先に 3 つの download が要る） |
+| `make analyze-genome` | ゲノム・注釈・リードを使う集計をすべて流し、`results/` に書く（1 時間ほど。先に download が要る） |
 | `make draw-figures` | `results/` の結果から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |
 | `make serve-site` | サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C） |
