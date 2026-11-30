@@ -15,6 +15,9 @@ download-genome: ## ゲノムを data/ にダウンロードする
 test: ## 解析の関数をテストする
 	poetry run pytest
 
+.PHONY: check
+check: test build-site ## CI と同じ検査（テストとサイトのビルド）を流す
+
 .PHONY: serve-site
 serve-site: ## サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C）
 	poetry run mkdocs serve

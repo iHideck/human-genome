@@ -34,6 +34,7 @@
 | `make analyze-genome` | ゲノム・注釈・リードを使う集計をすべて流し、`results/` に書く（1 時間ほど。先に download が要る） |
 | `make draw-figures` | `results/` の結果から、`figures/` に図を書く |
 | `make test` | 解析の関数をテストする |
+| `make check` | CI と同じ検査（テストとサイトのビルド）を流す。PR と main への push で `.github/workflows/ci.yml` も同じものを流す |
 | `make serve-site` | サイトを http://127.0.0.1:8000 で開く（止めるのは Ctrl+C） |
 | `make build-site` | サイトを `site/` に書き出す |
 
